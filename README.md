@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Elohor
 
-<!--
-**Louise1794/Louise1794** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring data analyst with experience in SQL, Python, Tableau, and data visualization.
 
-Here are some ideas to get you started:
+## Skills
+- SQL (BigQuery)
+- Python (Pandas)
+- Tableau
+- Data Cleaning
+- Data Visualization
+- Statistical Analysis
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Portfolio Projects
+- Bellabeat Case Study
+- (Future projects)
+
+- 🌱 I’m currently still trying to get the hang of SQL, but I'm improving ( •̀ ω •́ )✧
+
