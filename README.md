@@ -12,7 +12,8 @@ Aspiring data analyst with experience in SQL, Python, Tableau, and data visualiz
 
 ## Portfolio Projects
 - Bellabeat Case Study
-- (Future projects)
+- (Future projects- still in the workshop)
 
 - 🌱 I’m currently still trying to get the hang of SQL, but I'm improving ( •̀ ω •́ )✧
+- If anyone sees like a MASSIVE error or anything that doesn't correlate, please reach out
 
